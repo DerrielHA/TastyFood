@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Data Kontak — Tasty Food Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-text">
+                <span class="brand-title">TASTY FOOD</span>
+                <span class="brand-subtitle">ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <span class="sidebar-section-label">Menu Utama</span>
+            <ul>
+                <li class="menu-item ">
+                    <a href="index.html" class="menu-link">
+                        <i class="fa-solid fa-house"></i><span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="tentang.html" class="menu-link">
+                        <i class="fa-solid fa-circle-info"></i><span>Tentang</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="berita.html" class="menu-link">
+                        <i class="fa-solid fa-newspaper"></i><span>Berita</span>
+                    </a>
+                </li>
+
+                <li class="menu-item ">
+                    <a href="galeri.html" class="menu-link">
+                        <i class="fa-solid fa-images"></i><span>Galeri</span>
+                    </a>
+                </li>
+
+                <li class="menu-item active">
+                    <a href="kontak.html" class="menu-link">
+                        <i class="fa-solid fa-address-book"></i><span>Kontak</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="pesan.html" class="menu-link">
+                        <i class="fa-solid fa-envelope"></i><span>Pesan Masuk</span>
+                    </a>
+                    </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="menu-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+        </div>
+    </aside>
+
+    <div class="main-area">
+        <header class="navbar">
+            <div class="navbar-left">
+                <button class="sidebar-toggle-btn" id="sidebarToggle"><i class="fa-solid fa-bars"></i></button>
+                <div class="navbar-title">
+                    <h1>Edit Data Kontak</h1>
+                    <p>Perbarui informasi kontak restoran</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="card">
+                <div class="card-body">
+                    <form onsubmit="return false;">
+                        <div class="form-grid">
+                            <div class="form-group full">
+                                <label>Alamat <span class="req">*</span></label>
+                                <textarea class="form-control" style="min-height:90px;" required>Jl. Braga No. 45, Bandung, Jawa Barat</textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Email <span class="req">*</span></label>
+                                <input type="email" class="form-control" value="info@tastyfood.co.id" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone <span class="req">*</span></label>
+                                <input type="text" class="form-control" value="(022) 4210-9988" required>
+                            </div>
+                            <div class="form-group full">
+                                <label>Google Maps (Embed Link) <span class="req">*</span></label>
+                                <input type="text" class="form-control" value="https://www.google.com/maps/embed?pb=..." required>
+                                <p class="form-hint">Tempel link "Embed a map" dari Google Maps &rarr; Share &rarr; Embed a map.</p>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Simpan Perubahan</button>
+                            <a href="kontak.html" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> Kembali</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

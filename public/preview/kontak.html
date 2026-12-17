@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak — Tasty Food Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-text">
+                <span class="brand-title">TASTY FOOD</span>
+                <span class="brand-subtitle">ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <span class="sidebar-section-label">Menu Utama</span>
+            <ul>
+                <li class="menu-item ">
+                    <a href="index.html" class="menu-link">
+                        <i class="fa-solid fa-house"></i><span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="tentang.html" class="menu-link">
+                        <i class="fa-solid fa-circle-info"></i><span>Tentang</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="berita.html" class="menu-link">
+                        <i class="fa-solid fa-newspaper"></i><span>Berita</span>
+                    </a>
+                </li>
+
+                <li class="menu-item ">
+                    <a href="galeri.html" class="menu-link">
+                        <i class="fa-solid fa-images"></i><span>Galeri</span>
+                    </a>
+                </li>
+
+                <li class="menu-item active">
+                    <a href="kontak.html" class="menu-link">
+                        <i class="fa-solid fa-address-book"></i><span>Kontak</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="pesan.html" class="menu-link">
+                        <i class="fa-solid fa-envelope"></i><span>Pesan Masuk</span>
+                    </a>
+                    </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="menu-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+        </div>
+    </aside>
+
+    <div class="main-area">
+        <header class="navbar">
+            <div class="navbar-left">
+                <button class="sidebar-toggle-btn" id="sidebarToggle"><i class="fa-solid fa-bars"></i></button>
+                <div class="navbar-title">
+                    <h1>Kontak</h1>
+                    <p>Kelola informasi kontak dan lokasi restoran</p>
+                </div>
+            </div>
+
+        </header>
+
+        <main class="page-content">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Daftar Data Kontak</h3>
+                    <a href="kontak-create.html" class="btn btn-primary"><i class="fa-solid fa-plus"></i> Tambah Data</a>
+                </div>
+                <div class="js-datatable" data-page-size="10">
+                    <div class="table-toolbar">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" class="js-table-search" placeholder="Cari alamat / email...">
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width:60px;">No</th>
+                                    <th>Alamat</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Google Maps</th>
+                                    <th style="width:140px;">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-row>
+                                    <td>1</td>
+                                    <td class="cell-title">Jl. Braga No. 45, Bandung, Jawa Barat</td>
+                                    <td class="cell-muted">info@tastyfood.co.id</td>
+                                    <td class="cell-muted">(022) 4210-9988</td>
+                                    <td><span class="badge badge-muted"><i class="fa-solid fa-map-location-dot"></i> Terpasang</span></td>
+                                    <td>
+                                        <div class="action-group">
+                                            <a href="kontak-edit.html" class="btn-icon btn-edit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                                            <button type="button" class="btn-icon btn-delete js-delete-btn" data-action="#" data-name="Jl. Braga No. 45, Bandung" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="js-empty-row" style="display:none;">
+                                    <td colspan="6">
+                                        <div class="empty-state"><i class="fa-regular fa-folder-open"></i><p>Belum ada data yang cocok ditemukan.</p></div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-footer">
+                        <div class="entries-select">
+                            <span>Tampilkan</span>
+                            <select class="js-page-size">
+                                <option value="5">5</option>
+                                <option value="10" selected>10</option>
+                                <option value="25">25</option>
+                                <option value="50">50</option>
+                            </select>
+                            <span class="js-table-count">data</span>
+                        </div>
+                        <div class="js-table-pagination pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

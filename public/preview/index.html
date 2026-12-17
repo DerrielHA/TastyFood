@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Tasty Food Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-text">
+                <span class="brand-title">TASTY FOOD</span>
+                <span class="brand-subtitle">ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <span class="sidebar-section-label">Menu Utama</span>
+            <ul>
+                <li class="menu-item active">
+                    <a href="index.html" class="menu-link">
+                        <i class="fa-solid fa-house"></i><span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="tentang.html" class="menu-link">
+                        <i class="fa-solid fa-circle-info"></i><span>Tentang</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="berita.html" class="menu-link">
+                        <i class="fa-solid fa-newspaper"></i><span>Berita</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="galeri.html" class="menu-link">
+                        <i class="fa-solid fa-images"></i><span>Galeri</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="kontak.html" class="menu-link">
+                        <i class="fa-solid fa-address-book"></i><span>Kontak</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="pesan.html" class="menu-link">
+                        <i class="fa-solid fa-envelope"></i><span>Pesan Masuk</span>
+                    </a>
+                    </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="menu-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+        </div>
+    </aside>
+
+    <div class="main-area">
+        <header class="navbar">
+            <div class="navbar-left">
+                <button class="sidebar-toggle-btn" id="sidebarToggle"><i class="fa-solid fa-bars"></i></button>
+                <div class="navbar-title">
+                    <h1>Dashboard</h1>
+                    <p>Ringkasan aktivitas admin Tasty Food</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="welcome-card">
+                <div>
+                    <h1>Selamat Datang, Admin</h1>
+                    <p>Kelola konten website Tasty Food dari satu tempat — mulai dari profil restoran, berita, galeri, hingga pesan yang masuk dari pelanggan.</p>
+                </div>
+            </div>
+
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <div class="stat-icon bg-dark"><i class="fa-solid fa-circle-info"></i></div>
+                    <div class="stat-info"><div class="stat-value">4</div><div class="stat-label">Data Tentang</div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-accent"><i class="fa-solid fa-newspaper"></i></div>
+                    <div class="stat-info"><div class="stat-value">12</div><div class="stat-label">Berita</div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-info"><i class="fa-solid fa-images"></i></div>
+                    <div class="stat-info"><div class="stat-value">28</div><div class="stat-label">Foto Galeri</div></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon bg-success"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="stat-info"><div class="stat-value">7</div><div class="stat-label">Pesan Masuk</div></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body" style="display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+                    <div style="max-width:520px;">
+                        <h3 style="font-size:17px; margin-bottom:8px;">Tips Mengelola Konten</h3>
+                        <p style="color:var(--text-muted); font-size:13.5px;">Perbarui halaman <strong>Berita</strong> secara berkala agar pelanggan selalu mendapat informasi promo terbaru. Jangan lupa unggah foto menu terbaik di halaman <strong>Galeri</strong> untuk menarik minat pengunjung website.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

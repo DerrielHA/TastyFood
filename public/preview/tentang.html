@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang — Tasty Food Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-text">
+                <span class="brand-title">TASTY FOOD</span>
+                <span class="brand-subtitle">ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-menu">
+            <span class="sidebar-section-label">Menu Utama</span>
+            <ul>
+                <li class="menu-item ">
+                    <a href="index.html" class="menu-link">
+                        <i class="fa-solid fa-house"></i><span>Dashboard</span>
+                    </a>
+                </li>
+
+                <li class="menu-item active">
+                    <a href="tentang.html" class="menu-link">
+                        <i class="fa-solid fa-circle-info"></i><span>Tentang</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="berita.html" class="menu-link">
+                        <i class="fa-solid fa-newspaper"></i><span>Berita</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="galeri.html" class="menu-link">
+                        <i class="fa-solid fa-images"></i><span>Galeri</span>
+                    </a>
+                </li>
+
+                <li class="menu-item">
+                    <a href="kontak.html" class="menu-link">
+                        <i class="fa-solid fa-address-book"></i><span>Kontak</span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="pesan.html" class="menu-link">
+                        <i class="fa-solid fa-envelope"></i><span>Pesan Masuk</span>
+                    </a>
+                    </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#" class="menu-link"><i class="fa-solid fa-arrow-right-from-bracket"></i><span>Logout</span></a>
+        </div>
+    </aside>
+
+    <div class="main-area">
+        <header class="navbar">
+            <div class="navbar-left">
+                <button class="sidebar-toggle-btn" id="sidebarToggle"><i class="fa-solid fa-bars"></i></button>
+                <div class="navbar-title">
+                    <h1>Tentang</h1>
+                    <p>Kelola informasi profil restoran Tasty Food</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="page-content">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Daftar Data Tentang</h3>
+                    <a href="tentang-create.html" class="btn btn-primary">
+                        <i class="fa-solid fa-plus"></i> Tambah Data
+                    </a>
+                </div>
+
+                <div class="js-datatable" data-page-size="10">
+                    <div class="table-toolbar">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" class="js-table-search" placeholder="Cari judul...">
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width:60px;">No</th>
+                                    <th style="width:90px;">Gambar</th>
+                                    <th>Judul</th>
+                                    <th>Tanggal Dibuat</th>
+                                    <th style="width:140px;">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-row>
+                                    <td>1</td>
+                                    <td><img src="https://placehold.co/100x100/F8F9FA/111827?text=Foto" class="table-thumb" alt="Gambar"></td>
+                                    <td class="cell-title">Sejarah & Visi Restoran Tasty Food</td>
+                                    <td class="cell-muted">03 Agustus 2026</td>
+                                    <td>
+                                        <div class="action-group">
+                                            <a href="tentang-edit.html" class="btn-icon btn-edit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                                            <button type="button" class="btn-icon btn-delete js-delete-btn" data-action="#" data-name="Sejarah & Visi Restoran Tasty Food" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr data-row>
+                                    <td>2</td>
+                                    <td><img src="https://placehold.co/100x100/F8F9FA/111827?text=Foto" class="table-thumb" alt="Gambar"></td>
+                                    <td class="cell-title">Visi & Misi Perusahaan</td>
+                                    <td class="cell-muted">22 Juli 2026</td>
+                                    <td>
+                                        <div class="action-group">
+                                            <a href="tentang-edit.html" class="btn-icon btn-edit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                                            <button type="button" class="btn-icon btn-delete js-delete-btn" data-action="#" data-name="Visi & Misi Perusahaan" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr data-row>
+                                    <td>3</td>
+                                    <td><img src="https://placehold.co/100x100/F8F9FA/111827?text=Foto" class="table-thumb" alt="Gambar"></td>
+                                    <td class="cell-title">Filosofi Rasa Tasty Food</td>
+                                    <td class="cell-muted">10 Juli 2026</td>
+                                    <td>
+                                        <div class="action-group">
+                                            <a href="tentang-edit.html" class="btn-icon btn-edit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                                            <button type="button" class="btn-icon btn-delete js-delete-btn" data-action="#" data-name="Filosofi Rasa Tasty Food" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr data-row>
+                                    <td>4</td>
+                                    <td><img src="https://placehold.co/100x100/F8F9FA/111827?text=Foto" class="table-thumb" alt="Gambar"></td>
+                                    <td class="cell-title">Struktur Tim Chef Profesional</td>
+                                    <td class="cell-muted">28 Juni 2026</td>
+                                    <td>
+                                        <div class="action-group">
+                                            <a href="tentang-edit.html" class="btn-icon btn-edit" title="Edit"><i class="fa-solid fa-pen"></i></a>
+                                            <button type="button" class="btn-icon btn-delete js-delete-btn" data-action="#" data-name="Struktur Tim Chef Profesional" title="Hapus"><i class="fa-solid fa-trash"></i></button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="js-empty-row" style="display:none;">
+                                    <td colspan="5">
+                                        <div class="empty-state">
+                                            <i class="fa-regular fa-folder-open"></i>
+                                            <p>Belum ada data yang cocok ditemukan.</p>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="table-footer">
+                        <div class="entries-select">
+                            <span>Tampilkan</span>
+                            <select class="js-page-size">
+                                <option value="5">5</option>
+                                <option value="10" selected>10</option>
+                                <option value="25">25</option>
+                                <option value="50">50</option>
+                            </select>
+                            <span class="js-table-count">data</span>
+                        </div>
+                        <div class="js-table-pagination pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
